@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>School Gallery | Sacred Heart Secondary School</title>
+
+    <meta name="description"
+          content="Explore photographs and activities at Sacred Heart Secondary School, Muleba, Kagera, Tanzania.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="top-bar">
+        <p>Muleba, Kagera Region, Tanzania</p>
+        <p>Welcome to Sacred Heart Secondary School</p>
+    </div>
+
+    <header class="header">
+
+        <div class="school-brand">
+            <img src="images/logo.png" alt="School Logo">
+
+            <div>
+                <h1>SACRED HEART</h1>
+                <p>SECONDARY SCHOOL</p>
+                <small>MULEBA - KAGERA, TANZANIA</small>
+            </div>
+        </div>
+
+        <button class="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="academics.html">Academics</a>
+            <a href="teachers.html">Teachers</a>
+            <a href="facilities.html">Facilities</a>
+            <a href="gallery.html" class="active">Gallery</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="page-banner">
+
+            <span>MEMORIES AND MOMENTS</span>
+
+            <h2>Our School Gallery</h2>
+
+            <p>
+                Explore the memorable moments,
+                activities and environment of our school.
+            </p>
+
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> / Gallery
+            </div>
+
+        </section>
+
+        <!-- GALLERY INTRODUCTION -->
+        <section class="gallery-introduction">
+
+            <div class="section-heading">
+                <span>EXPLORE OUR SCHOOL</span>
+                <h2>Life at Sacred Heart</h2>
+            </div>
+
+            <p>
+                Every photograph tells a story.
+                Discover different moments and activities
+                that form part of life at Sacred Heart
+                Secondary School.
+            </p>
+
+        </section>
+
+        <!-- GALLERY FILTERS -->
+        <section class="gallery-section">
+
+            <div class="gallery-filters">
+
+                <button class="filter-btn active"
+                        data-filter="all">
+                    All Photos
+                </button>
+
+                <button class="filter-btn"
+                        data-filter="school">
+                    School Environment
+                </button>
+
+                <button class="filter-btn"
+                        data-filter="students">
+                    Students
+                </button>
+
+                <button class="filter-btn"
+                        data-filter="activities">
+                    Activities
+                </button>
+
+                <button class="filter-btn"
+                        data-filter="teachers">
+                    Teachers
+                </button>
+
+            </div>
+
+            <div class="gallery-grid">
+
+                <div class="gallery-item" data-category="school">
+
+                    <img src="images/gallery-school.jpg"
+                         alt="Sacred Heart school environment">
+
+                    <div class="gallery-overlay">
+                        <h3>Our School</h3>
+                        <p>School environment</p>
+                    </div>
+
+                </div>
+
+                <div class="gallery-item" data-category="students">
+
+                    <img src="images/gallery-students.jpg"
+                         alt="Students at school">
+
+                    <div class="gallery-overlay">
+                        <h3>Our Students</h3>
+                        <p>Student life</p>
+                    </div>
+
+                </div>
+
+                <div class="gallery-item" data-category="activities">
+
+                    <img src="images/gallery-classroom.jpg"
+                         alt="Classroom learning activities">
+
+                    <div class="gallery-overlay">
+                        <h3>Classroom Activities</h3>
+                        <p>Teaching and learning</p>
+                    </div>
+
+                </div>
+
+                <div class="gallery-item" data-category="teachers">
+
+                    <img src="images/gallery-teachers.jpg"
+                         alt="School teachers">
+
+                    <div class="gallery-overlay">
+                        <h3>Our Teachers</h3>
+                        <p>Dedicated educators</p>
+                    </div>
+
+                </div>
+
+                <div class="gallery-item" data-category="activities">
+
+                    <img src="images/gallery-sports.jpg"
+                         alt="School sports activities">
+
+                    <div class="gallery-overlay">
+                        <h3>Sports Activities</h3>
+                        <p>Teamwork and recreation</p>
+                    </div>
+
+                </div>
+
+                <div class="gallery-item" data-category="school">
+
+                    <img src="images/gallery-building.jpg"
+                         alt="School building">
+
+                    <div class="gallery-overlay">
+                        <h3>School Buildings</h3>
+                        <p>Our learning environment</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- IMAGE VIEWER -->
+        <div class="gallery-lightbox"
+             id="galleryLightbox"
+             role="dialog"
+             aria-modal="true"
+             aria-label="Enlarged gallery photograph"
+             aria-hidden="true">
+
+            <button class="lightbox-close"
+                    aria-label="Close image viewer">
+                &times;
+            </button>
+
+            <button class="lightbox-prev"
+                    aria-label="Previous image">
+                &#10094;
+            </button>
+
+            <img id="lightboxImage"
+                 src=""
+                 alt="Enlarged school photograph">
+
+            <button class="lightbox-next"
+                    aria-label="Next image">
+                &#10095;
+            </button>
+
+            <p id="lightboxCaption"></p>
+
+        </div>
+
+        <!-- GALLERY MESSAGE -->
+        <section class="gallery-message">
+
+            <span>OUR SCHOOL, OUR PRIDE</span>
+
+            <h2>Education is the Way Up.</h2>
+
+            <p>
+                Celebrating learning, discipline,
+                teamwork and the achievements of
+                our school community.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div>
+                <h3>SACRED HEART SECONDARY SCHOOL</h3>
+                <p>Education is the Way Up.</p>
+                <p>Muleba - Kagera, Tanzania.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="academics.html">Academics</a>
+                <a href="teachers.html">Teachers</a>
+                <a href="facilities.html">Facilities</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p>
+                &copy; <span id="current-year">2026</span>
+                Sacred Heart Secondary School.
+                All Rights Reserved.
+            </p>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="gallery.js"></script>
+
+</body>
+</html>
